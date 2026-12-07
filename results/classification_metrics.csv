@@ -1,0 +1,3 @@
+Model,Accuracy,Macro_F1
+Logistic Regression,0.65,0.6451703745423825
+Random Forest,0.5833333333333334,0.5804195804195804

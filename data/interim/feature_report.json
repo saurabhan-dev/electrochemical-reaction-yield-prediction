@@ -1,0 +1,8 @@
+{
+  "rows_featured": 296,
+  "invalid_smiles_rows": 0,
+  "descriptor_count_per_reactant": 22,
+  "fingerprint_bits_per_reactant": 2048,
+  "feature_columns_including_id_and_target": 4163,
+  "invalid_smiles": []
+}

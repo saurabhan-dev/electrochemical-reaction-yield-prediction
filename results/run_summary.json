@@ -1,0 +1,24 @@
+{
+  "random_state": 42,
+  "test_fraction": 0.2,
+  "rows_used": 296,
+  "training_rows": 236,
+  "test_rows": 60,
+  "best_model": "Random Forest",
+  "best_model_metrics": {
+    "Model": "Random Forest",
+    "R2": 0.2552934643098088,
+    "MAE": 15.052544024783085,
+    "RMSE": 19.182593960674826
+  },
+  "product_fields_used_as_predictors": false,
+  "xgboost_best_training_cv_r2": 0.1319311621508208,
+  "xgboost_best_parameters": {
+    "regressor__subsample": 0.7,
+    "regressor__reg_lambda": 1.0,
+    "regressor__n_estimators": 200,
+    "regressor__max_depth": 2,
+    "regressor__learning_rate": 0.03,
+    "regressor__colsample_bytree": 0.5
+  }
+}

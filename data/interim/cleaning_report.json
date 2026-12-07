@@ -1,0 +1,7 @@
+{
+  "source_rows": 335,
+  "rows_with_missing_or_non_numeric_yield": 39,
+  "rows_with_missing_reactant1_smiles": 0,
+  "clean_rows": 296,
+  "removed_rows": 39
+}
